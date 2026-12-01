@@ -10,13 +10,13 @@ const brandColor: MantineColorsTuple = [
   '#3b4ea1', // 인덱스 6: 요청하신 메인 색상
   '#344797',
   '#2c3e87',
-  '#223377',
+  '#223377'
 ];
 
 export const theme = createTheme({
   colors: {
-    brand: brandColor,
+    brand: brandColor
   },
   primaryColor: 'brand',
-  primaryShade: 6,
+  primaryShade: 6
 });

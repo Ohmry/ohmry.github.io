@@ -1,12 +1,4 @@
-import {
-  Text,
-  Flex,
-  Image,
-  type MantineStyleProps,
-  UnstyledButton,
-  CopyButton,
-  Tooltip
-} from '@mantine/core';
+import { Text, Flex, Image, type MantineStyleProps } from '@mantine/core';
 import type { ReactElement } from 'react';
 import { CopyableText } from './CopyableText';
 
@@ -25,7 +17,11 @@ export function UserProfile({ p }: MantineStyleProps): ReactElement {
         <Text size="md" fw="bold">
           Lee Byunghoon
         </Text>
-        <CopyableText size='sm' c="dimmed" value="o.ohmry@gmail.com"></CopyableText>
+        <CopyableText
+          size="sm"
+          c="dimmed"
+          value="o.ohmry@gmail.com"
+        ></CopyableText>
       </Flex>
     </Flex>
   );
