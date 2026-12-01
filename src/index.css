@@ -3,3 +3,9 @@ html {
   user-select: none;
   -webkit-user-select: none;
 }
+
+.mantine-ActionIcon-root,
+.mantine-NavLink-root,
+.mantine-Button-root {
+  cursor: pointer;
+}
