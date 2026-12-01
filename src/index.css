@@ -6,6 +6,7 @@ html {
 
 .mantine-ActionIcon-root,
 .mantine-NavLink-root,
-.mantine-Button-root {
+.mantine-Button-root,
+.mantine-Anchor-root {
   cursor: pointer;
 }

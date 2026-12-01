@@ -15,7 +15,7 @@ export function AppLayout(): ReactElement {
       header={{ height: 52 }}
       navbar={{
         breakpoint: 'sm',
-        width: 260,
+        width: 300,
         collapsed: {
           mobile: !mobileOpened,
           desktop: !desktopOpened
