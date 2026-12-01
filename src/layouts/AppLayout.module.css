@@ -1,0 +1,22 @@
+.header,
+.navbar,
+.main {
+  background-color: #ffffff;
+}
+
+.main {
+  display: flex;
+  height: calc(
+    100dvh - var(--app-shell-header-height) - var(--app-shell-header-offset)
+  );
+  overflow: hidden;
+}
+
+.frame {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  background-color: #f5f5f5;
+  border: 1px solid #dddddd;
+  border-top-left-radius: 15px;
+}
